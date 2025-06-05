@@ -18,7 +18,7 @@ what is TD, in one sentence?
 
 > a gathering of catalysts.
 
-what is TD, in another sentence:
+what is TD, in another sentence?
 
 > a space - any physical space: it could be a picnic mat on a green field in a public park - where it is easier to 
 > find a genius from the fringes of society, who can agitate you sufficiently into an unexpectedly delightful project.
