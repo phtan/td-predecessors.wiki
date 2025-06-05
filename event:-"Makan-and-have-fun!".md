@@ -2,7 +2,7 @@ Date: 8 Aug 2024
 
 Title: Makan and Have Fun!
 
-Association: GUI
+Association: [GUI](https://github.com/phtan/td-predecessors/wiki/association:-Ground-Up-Initiative)
 
 ## People:
 
