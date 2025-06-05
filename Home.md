@@ -22,3 +22,8 @@ what is TD, in another sentence?
 
 > a space - any physical space: it could be a picnic mat on a green field in a public park - where it is easier to 
 > find a genius from the fringes of society, who can agitate you sufficiently into an unexpectedly delightful project.
+
+## further reading
+
+1. "50 years on, Mark Granovetter’s ‘The Strength of Weak Ties’ is stronger than ever. In 1973, Stanford sociologist Mark Granovetter showed just how important casual acquaintances are." https://news.stanford.edu/stories/2023/07/strength-weak-ties
+0. "Cultivating Communities of Practice: A guide to managing knowledge". a book by: Wenger, McDermott and Snyder. 
