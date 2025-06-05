@@ -4,7 +4,7 @@ Title: Makan and Have Fun!
 
 People:
 
-0. Julian
+0. [Julian](https://github.com/phtan/td-predecessors/wiki/Julian)
 0. Tony
 0. Eugene
 0. Gen
