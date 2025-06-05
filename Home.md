@@ -10,9 +10,9 @@ in a niche).
 what are the values of the TD community (that survive after death)?
 
 > this is a community of practice; we are not just a social club where people know each other well. we gather together to maintain a practice, which is:
-> To do things you have never before, 
-> to get yourself out of a situation of stagnation in your life, (whatever your current circumstances that may be). to do that, you might want to talk 
-> to a catalyst-like human: interesting strangers who inspire and encourage yourself (in "real life", not just in Cyber-space).
+> To do things you have never done before, 
+> to get yourself out of a situation of stagnation in your life, (whatever your current circumstances may be). to do that, you might want to talk 
+> to a catalyst-like human: interesting strangers who inspire and encourage yourself. You meet them in "real life", not just in Cyber-space).
 
 what is TD, in one sentence? 
 
