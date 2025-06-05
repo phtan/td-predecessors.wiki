@@ -1,0 +1,19 @@
+Welcome to the **td-predecessors** wiki!
+
+I strive to make this a [memex](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/).
+
+This is an attempt to bear witness for the next generation, after the TD community dies a natural death. (just like humans, a community is born, and then, a community matures - or faces a dramatic moment of tension - and then, a community dies, freeing up resources for another community that can better fill
+in a niche).
+
+## values 
+
+what are the values of the TD community (that survive after death)?
+
+> this is a community of practice; we are not just a social club where people know each other well. we gather together to maintain a practice, which is:
+> To do things you have never before, 
+> to get yourself out of a situation of stagnation in your life, (whatever your current circumstances that may be). to do that, you might want to talk 
+> to a catalyst-like human: interesting strangers who inspire and encourage yourself (in "real life", not just in Cyber-space).
+
+what is TD, in one sentence? 
+
+> a gathering of catalysts.
