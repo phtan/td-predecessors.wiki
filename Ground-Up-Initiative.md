@@ -1,0 +1,11 @@
+Date: 8 Aug 2024
+
+Title: Makan and Have Fun!
+
+People:
+
+0. Julian
+0. Tony
+0. Eugene
+0. Gen
+0. Lauryn
