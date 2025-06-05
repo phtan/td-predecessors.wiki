@@ -6,4 +6,8 @@
 ## events
 
 1. Linocut
-0. Blackout Poetry. 30 Dec 2024.
+0. Blackout Poetry. [30 Dec 2024.](https://github.com/phtan/td-predecessors/wiki/event:-Blackout-Poetry)
+
+## associations
+
+- Forest School
