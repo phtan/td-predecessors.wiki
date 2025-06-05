@@ -1,11 +1,3 @@
-Date: 8 Aug 2024
+## Hyperlinks 
 
-Title: Makan and Have Fun!
-
-People:
-
-0. [Julian](https://github.com/phtan/td-predecessors/wiki/Julian)
-0. Tony
-0. Eugene
-0. [Gen](https://github.com/phtan/td-predecessors/wiki/human:-Gen)
-0. Lauryn
+- https://t.me/GUInews
