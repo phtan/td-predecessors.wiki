@@ -6,4 +6,4 @@ Hyperlinks
 
 Associations:
 
-- G.U.I.
+- [G.U.I.](https://github.com/phtan/td-predecessors/wiki/Ground-Up-Initiative)
