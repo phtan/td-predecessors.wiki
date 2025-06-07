@@ -5,7 +5,7 @@
 
 ## obituary
 
-```
+
 "One of the identities I hold is a coach at Forest School Singapore (FSS), started by a dear friend I met, Darren through one of the many connections at Ground-Up Initiative (GUI or 聚友爱). I always like to tell people I meet that I think GUI is a form of 'forest school' for adults.I want to spotlight FSS (which is not on LinkedIn) on this special day, as in less than a year from now on 5 Nov 2024, FSS operations will cease as part of its business exit plan.
 
 There are many things about the work that Darren and his team has started which has boosted well-being in many ways for many families in Singapore. I am so happy for his decision and am proud of the process he has undertaken to come to this stage as a business owner. Click on the link to find out more about what I mean!
@@ -18,7 +18,8 @@ Find out more about Forest School Singapore at https://forestschooleducationseri
 You can also check out my InstaStories highlight labelled "forest school" if you'd like to find out more:
 
  https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTU5NTc3NjIxMDA2MjU0/?story_media_id=2355737650517518659_20914336&igshid=MzRlODBiNWFlZA%3D%3D#
-```
+
+---
 
 Posted by Koo Hui Ying, on [LinkedIn](https://www.linkedin.com/posts/huiyingkoo_a-good-death-closure-of-forest-school-singapore-activity-7137833101849735170-HG4V). Also in [Internet Archive](https://web.archive.org/web/20250607113946/https://www.linkedin.com/posts/huiyingkoo_a-good-death-closure-of-forest-school-singapore-activity-7137833101849735170-HG4V)
 
