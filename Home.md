@@ -27,5 +27,5 @@ what is TD, in another sentence?
 
 1. "50 years on, Mark Granovetter’s ‘The Strength of Weak Ties’ is stronger than ever. In 1973, Stanford sociologist Mark Granovetter showed just how important casual acquaintances are." https://news.stanford.edu/stories/2023/07/strength-weak-ties
 0. "Cultivating Communities of Practice: A guide to managing knowledge". a book by: Wenger, McDermott and Snyder. 
-0. '“Penny Universities”: How British coffeehouses changed the intellectual world
+0. '“Penny Universities”: How British coffeehouses changed the intellectual world.
 Centuries ago, the typical British coffeehouse was more like a “school without a master” than a place to grab a quick boost of caffeine.' https://bigthink.com/the-past/penny-universities-coffeehouse/
